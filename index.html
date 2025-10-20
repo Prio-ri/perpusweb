@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Peminjaman Buku - Perpustakaan Senang Bersama</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Perpustakaan "Senang Bersama"</h2>
+        <p>Silakan isi data peminjam buku di bawah ini:</p>
+
+        <form action="proses.php" method="POST">
+            <label>Nama Peminjam:</label>
+            <input type="text" name="nama" required>
+
+            <label>Kelas:</label>
+            <input type="text" name="kelas" required>
+
+            <label>Judul Buku:</label>
+            <input type="text" name="judul" required>
+
+            <label>Tanggal Pinjam:</label>
+            <input type="date" name="tgl_pinjam" required>
+
+            <label>Tanggal Kembali:</label>
+            <input type="date" name="tgl_kembali" required>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+</body>
+</html>
